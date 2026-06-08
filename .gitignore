@@ -1,0 +1,32 @@
+# Build output
+Debug/
+Release/
+*/Debug/
+*/Release/
+
+*.elf
+*.map
+*.hex
+*.bin
+*.srec
+*.lst
+*.o
+*.d
+*.a
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE user-specific files
+*.launch
+*.user
+
+# Optional workspace cache
+.metadata/
